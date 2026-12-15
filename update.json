@@ -4,8 +4,18 @@
   "summary": "Host information on Windows and Linux: hostname, CPUs, memory, swap, uptime, load, OS version, machine id; pure /proc, os-release and cgroup parsers.",
   "domain": "system-os",
   "use_when": "Use it to read machine, OS and resource stats; to launch programs use tigr_process.",
-  "keywords": ["system info", "hostname", "cpu", "memory", "uptime", "os-release", "/proc", "cgroup", "machine id"],
-  "latest": "v0.3.0",
+  "keywords": [
+    "system info",
+    "hostname",
+    "cpu",
+    "memory",
+    "uptime",
+    "os-release",
+    "/proc",
+    "cgroup",
+    "machine id"
+  ],
+  "latest": "v0.3.1",
   "versions": {
     "v0.1.2": {
       "url": "https://github.com/conkiubebong/tigr-system/releases/download/v0.1.2/tigr-system-v0.1.2.zip",
@@ -22,6 +32,12 @@
     "v0.3.0": {
       "url": "https://github.com/conkiubebong/tigr_system/releases/download/v0.3.0/tigr_system-v0.3.0.zip",
       "sha256": "6267a71984881174df1976a0cf0e467e86cf3a1c72b9e38c7851d98416f52e69",
+      "date": "2026-12-15",
+      "dependencies": {}
+    },
+    "v0.3.1": {
+      "url": "https://github.com/conkiubebong/tigr_system/releases/download/v0.3.1/tigr_system-v0.3.1.zip",
+      "sha256": "6ee974759eca724121c34454b4594774a717e8a6d54b16fa2d855ff41c0af098",
       "date": "2026-12-15",
       "dependencies": {}
     }
