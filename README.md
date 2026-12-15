@@ -1,11 +1,11 @@
-# tigr-system
+# tigr_system
 
 Host information for Tigr on Windows and Linux: host name, CPU count and times, memory and swap, uptime, load averages, OS version, machine id and architecture. Pure parsers plus two operating system adapters, with no child processes. Verified on Windows x64 and Linux x64.
 
 ## Install
 
 ```
-daomai install tigr-system
+daomai install tigr_system
 ```
 
 ## Quick start

@@ -1,4 +1,4 @@
-# tigr-system documentation
+# tigr_system documentation
 
 - [Host information](host-information.md): `host_info()` and the adapter functions.
 - [Parsers](parsers.md): `system`, for text you already have.

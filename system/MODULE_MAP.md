@@ -1,8 +1,8 @@
 # Module map
 
-Public API and dependency map for **tigr-system**.
+Public API and dependency map for **tigr_system**.
 
-- Distribution `tigr-system`; imports `system`, `system_windows`, `system_linux`.
+- Distribution `tigr_system`; imports `system`, `system_windows`, `system_linux`.
 - No dependencies.
 
 ## Capabilities

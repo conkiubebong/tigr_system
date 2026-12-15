@@ -71,5 +71,5 @@ echo "btime=$(awk '/^btime/{print $2}' /proc/stat)"
     Check 'linux boot' ([math]::Abs([int64]$t.btime - [int64]$l.boot) -le 5)
     Check 'linux stat cpus' ([int]$l.stat_cpus -ge 1 -and [int]$l.stat_cpus -le [int]$l.cpu_count)
 }
-Write-Host "tigr-system tests: $total adapter checks, $fail failures (parser counts are printed above)"
+Write-Host "tigr_system tests: $total adapter checks, $fail failures (parser counts are printed above)"
 exit $(if ($fail -eq 0) { 0 } else { 1 })
