@@ -1,7 +1,7 @@
-﻿# Run from a clean checkout:  powershell -NoProfile -ExecutionPolicy Bypass -File tests\run_tests.ps1 [-Daomai path] [-NoWsl]
+# Run from a clean checkout:  powershell -NoProfile -ExecutionPolicy Bypass -File tests\run_tests.ps1 [-Daomai path] [-NoWsl]
 # Pure fixture tests on Windows and as a linux-x64 build in WSL; adapter smoke tests on each, compared with ground truth
 # taken from the system itself (hostname, nproc, uname, /etc/machine-id, registry, CIM).
-param([string]$Daomai = 'e:\github\Tigr\work\release\v0.2.4\payload\daomai.exe', [switch]$NoWsl, [string]$Distro = 'Debian')
+param([string]$Daomai = $(if ($env:DAOMAI) { $env:DAOMAI } else { 'daomai' }), [switch]$NoWsl, [string]$Distro = 'Debian')
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 $out = Join-Path $PSScriptRoot 'out'; New-Item -ItemType Directory -Force $out | Out-Null

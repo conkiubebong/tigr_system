@@ -1,6 +1,10 @@
 {
   "name": "tigr_system",
   "description": "Host information for Tigr on Windows and Linux: hostname, CPUs, memory, uptime, OS version, machine id, plus pure /proc, os-release and cgroup parsers.",
+  "summary": "Host information on Windows and Linux: hostname, CPUs, memory, swap, uptime, load, OS version, machine id; pure /proc, os-release and cgroup parsers.",
+  "domain": "system-os",
+  "use_when": "Use it to read machine, OS and resource stats; to launch programs use tigr_process.",
+  "keywords": ["system info", "hostname", "cpu", "memory", "uptime", "os-release", "/proc", "cgroup", "machine id"],
   "latest": "v0.3.0",
   "versions": {
     "v0.1.2": {

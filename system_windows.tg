@@ -4,7 +4,7 @@ Calls the Windows API directly (kernel32, ntdll, advapi32); no `wmic`, no
 PowerShell and no child process. Import this file or `system_linux`, never
 both: a Windows program that declares libc does not load.
 
-Declarations follow tigr-win32 (`GetTickCount64`, `Sleep`, ...), so a program can
+Declarations follow tigr_win32 (`GetTickCount64`, `Sleep`, ...), so a program can
 combine both modules. Addresses are `int`, blocks come from `mem.alloc`.
 """
 

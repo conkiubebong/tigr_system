@@ -7,7 +7,7 @@ stops at start, and a Windows program that declares libc does not load.
 
 Buffers come from libc `calloc` and addresses are passed as `int`: in compiler
 0.2.4 the Linux build has no `mem.alloc` and crashes on a `list[u8]` argument of
-an extern call (see tigr-serial).
+an extern call (see tigr_serial).
 """
 
 import mem

@@ -24,7 +24,7 @@ def main() -> int:
     mac_total = parse_macos_sysctl("hw.memsize: 17179869184\n")
     if mac_total.total_memory != 17179869184:
         return 7
-    print("tigr-system snapshot checks passed")
+    print("tigr_system snapshot checks passed")
     return 0
 
 
