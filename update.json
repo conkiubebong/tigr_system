@@ -1,7 +1,7 @@
 {
   "name": "tigr_system",
   "description": "Host information for Tigr on Windows and Linux: hostname, CPUs, memory, uptime, OS version, machine id, plus pure /proc, os-release and cgroup parsers.",
-  "latest": "v0.2.0",
+  "latest": "v0.3.0",
   "versions": {
     "v0.1.2": {
       "url": "https://github.com/conkiubebong/tigr-system/releases/download/v0.1.2/tigr-system-v0.1.2.zip",
@@ -14,6 +14,12 @@
       "sha256": "1790e995536d4b1ad8239b3e00be91231eb1906990b7a83f8377ce922438caf7",
       "date": "2026-12-12",
       "dependencies": {}
+    },
+    "v0.3.0": {
+      "url": "https://github.com/conkiubebong/tigr_system/releases/download/v0.3.0/tigr_system-v0.3.0.zip",
+      "sha256": "6267a71984881174df1976a0cf0e467e86cf3a1c72b9e38c7851d98416f52e69",
+      "date": "2026-12-15",
+      "dependencies": {}
     }
   },
   "imports": [
@@ -22,7 +28,6 @@
     "system_linux"
   ],
   "verified_targets": [
-    "windows-x64",
-    "linux-x64"
+    "windows-x64"
   ]
 }
