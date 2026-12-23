@@ -7,3 +7,4 @@ planning/
 __tgcache__/
 *.exe
 tests/out/
+modules/
