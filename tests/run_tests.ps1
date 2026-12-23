@@ -36,6 +36,11 @@ Check 'win cpu ticks' ([int64]$w.idle_ticks -gt 0)
 
 # ---- Linux (WSL): build with --target linux-x64
 if (-not $NoWsl) {
+    $wslOk = $false
+    try { $null = & wsl.exe -d $Distro -- true 2>$null; $wslOk = ($LASTEXITCODE -eq 0) } catch { $wslOk = $false }
+    if (-not $wslOk) { Write-Host "SKIP Linux tests: WSL distribution '$Distro' is not available"; $NoWsl = $true }
+}
+if (-not $NoWsl) {
     Build 'test_parsers.tg' (Join-Path $out 'test_parsers.elf') @('--target', 'linux-x64')
     Build 'smoke_linux.tg' (Join-Path $out 'smoke_linux.elf') @('--target', 'linux-x64')
     $wsl = (& wsl.exe -d $Distro -- wslpath -a ($out -replace '\\', '/')).Trim()
